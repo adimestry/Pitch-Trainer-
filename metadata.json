@@ -1,0 +1,5 @@
+{
+  "name": "Pitch Trainer — Startup Ideas",
+  "description": "A premium monochrome tool for entrepreneurs to refine their 1-minute startup pitches using AI evaluation.",
+  "requestFramePermissions": ["microphone"]
+}
